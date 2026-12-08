@@ -33,7 +33,7 @@ word_dict = {
     'gutter': 16,
     'sticky': 17,
     'unfortunate': 18,
-    'ecstacy': 19,
+    'ecstasy': 19,
     'consciousness': 20,
     'contradiction': 21,
     'stroll': 22,
@@ -151,7 +151,7 @@ word_dict = {
     'despise': 134,
     'technology': 135,
     'opinion': 136,
-    'prevalance': 137,
+    'prevalence': 137,
     'recognize': 138,
     'sector': 139,
     'password': 140,
@@ -312,7 +312,7 @@ word_dict = {
     'blender': 295,
     'fryer': 296,
     'microwave': 297,
-    'refridgeration': 298,
+    'refrigeration': 298,
     'garage': 299,
     'tools': 300,
     'abashed': 301,
@@ -462,7 +462,7 @@ while x == 0 and password_attempts != 3:
                         #Arithmetic functions
                         operation = input('What operation to use?: ')
                         if operation == 'Add':
-                            #Add 
+                            #Addition
                             num_of_addends2 = int(input('How many addends?: '))
                             def add(num_of_addends):
                                 add_total = 0
@@ -472,7 +472,7 @@ while x == 0 and password_attempts != 3:
                                 print('Sum: ' + str(add_total))
                             add(num_of_addends2)
                         elif operation == 'Subtract':
-                            #Subtract 
+                            #Subtraction
                             num_of_subtrahends2 = int(input('How many subtrahends?: '))
                             def subtract(num_of_subtrahends):
                                 sub_total = 0
@@ -485,7 +485,7 @@ while x == 0 and password_attempts != 3:
                                 print('Minuend: ' + str(sub_total))
                             subtract(num_of_subtrahends2)
                         elif operation == 'Divide':
-                            #Divide 
+                            #Division
                             def divide():
                                 dividend1 = int(input('Dividend 1: '))
                                 dividend2 = int(input('Dividend 2: '))
@@ -493,7 +493,7 @@ while x == 0 and password_attempts != 3:
                                 print('Quotient: ' + str(quotient))
                             divide()
                         elif operation == 'Multiply':
-                            #Multiply 
+                            #Multiplication
                             num_of_factors2 = int(input('How many factors?: '))
                             def multiply(num_of_factors):
                                 mult_total = 1
@@ -508,14 +508,14 @@ while x == 0 and password_attempts != 3:
                             sqrt_number = math.sqrt(sqrt_number)
                             print('Square root: ' + str(sqrt_number))
                         elif operation == 'Absolute Value':
-                            #Absolute value
+                            #Absolute Value
                             abs_number = float(input('Number to find absolute value of: '))
                             abs_number = abs(abs_number)
                             print('Absolute value: ' + str(abs_number))
                         else:
                             print('Invalid arithmetic operation.')
                     elif trig_or_arith == 'Trigonometric':
-                        #Trig functions
+                        #Trig Functions
                         #Note: many trig operations only work with data science (numpy) or mpmath/sympy
                         #Basic trig functions work with math module
                         operation = input('What operation to use?: ')
@@ -943,7 +943,7 @@ while x == 0 and password_attempts != 3:
                         else:
                             print('Invalid input.')
                 elif game == 'Guess The Word':
-                    #Guess the word
+                    #Guess the Word
                     hm_play_again = 0
                     while hm_play_again == 0:
                         random_dict = key = random.choice(list(word_dict.items()))
