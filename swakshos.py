@@ -442,7 +442,7 @@ word_dict = {
     'percentage': 425,
     }
 #Password
-password = 'Password123!'
+password = 'password'
 x = 0
 password_attempts = 0
 print('Welcome to Swaksh OS')
