@@ -12,7 +12,7 @@ from datetime import date
 from datetime import datetime
 from matplotlib import pyplot as plt
 from matplotlib import image as mpimg
-#Code Begins
+
 #Dictionary for random words
 word_dict = {
     'tomato': 1,
@@ -446,7 +446,7 @@ password = 'password'
 x = 0
 password_attempts = 0
 print('Welcome to Swaksh OS')
-#Infinite while loop, operating system starts here
+#Operating system starts here
 while x == 0 and password_attempts != 3:
     password_input = input('Enter password: ')
     if password_input == password:
@@ -680,11 +680,6 @@ while x == 0 and password_attempts != 3:
                 #About OS
                 print('Swaksh OS is an operating system founded by Swaksh Udupa in 2023.')
                 print('Your system is currently running on version 1.9.')
-            elif application == 'Invalid Application': 
-                #Infinite loop 
-                invalid = ''
-                while invalid == '':
-                    print('abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk')
             elif application == 'Custom/Metric Converter':
                 cm_input = input('Custom to Metric, Custom to Custom, or Metric to Metric?: ')
                 if cm_input == 'Custom to Metric':
@@ -777,7 +772,7 @@ while x == 0 and password_attempts != 3:
                             if rps_random == 'Rock':
                                 print('Draw.')
                             elif rps_random == 'Paper':
-                                print('You lose. Good luck next time!.')
+                                print('You lose. Good luck next time!')
                             elif rps_random == 'Scissors':
                                 print('Congratulations! You win!')
                         elif rps_input == 'Paper':
