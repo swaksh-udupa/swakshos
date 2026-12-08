@@ -653,28 +653,6 @@ while x == 0 and password_attempts != 3:
                     print('Formula: ' + str(for_class.circleCirc))
                 else:
                     print('Formula not found.')
-            elif application == 'Pi':
-                #Pi
-                print('First hundred digits of pi: ')
-                print('3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679')
-            elif application == 'Rick Astley':
-                #Rickroll
-                ra_val = 0
-                while ra_val == 0:
-                    print('YOU HAVE BEEN RICKROLLED.')
-            elif application == 'Chatbot':
-                #Chatbot
-                print('Hello! I\'m the Swaksh OS Chatbot! Please note that I am still being worked on, so I may not have answers to some questions.')
-                print('When you want to end the conversation, type END.')
-                chbt_val = 0
-                while chbt_val == 0:
-                    chbt_input = input('Enter what you would like to say: ')
-                    if chbt_input == 'Hello':
-                        print('Hi! How are you?')
-                    elif chbt_input == 'END':
-                        break
-                    elif chbt_input == 'How are you?':
-                        print('I\'m doing well, thank you for asking!')
             elif application == 'Time':
                 #Time
                 time_zone = input('UTC or Specific Time?: ')
@@ -698,14 +676,6 @@ while x == 0 and password_attempts != 3:
                 today = date.today()
                 fin_date = today.strftime('%B %d, %Y')
                 print('Today\'s Date (UTC): ' + str(fin_date))
-            elif application == 'Python':
-                #Python
-                py_input = input('Enter code: ')
-                print('Output: ', end='')
-                try:
-                    exec(py_input)
-                except:
-                    print('Error')
             elif application == 'About':
                 #About OS
                 print('Swaksh OS is an operating system founded by Swaksh Udupa in 2023.')
@@ -715,17 +685,6 @@ while x == 0 and password_attempts != 3:
                 invalid = ''
                 while invalid == '':
                     print('abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk')
-            elif application == 'Encoder/Decoder':
-                #Encoders and Decoders
-                enc_dec = input('Encoder/Decoder?: ')
-                if enc_dec == 'Encoder':
-                    #Encoder
-                    print('Encoder tool is still being worked on. We apologize for the inconvenience.')
-                elif enc_dec == 'Decoder':
-                    #Decoder
-                    print('Decoder tool is still being worked on. We apologize for the inconvenience.')
-                else:
-                    print('Invalid input.')
             elif application == 'Custom/Metric Converter':
                 cm_input = input('Custom to Metric, Custom to Custom, or Metric to Metric?: ')
                 if cm_input == 'Custom to Metric':
@@ -842,21 +801,6 @@ while x == 0 and password_attempts != 3:
                             rps_val = 0
                         elif rps_again == 'No':
                             rps_val = 1
-                        else:
-                            print('Invalid input.')
-                elif game == 'Logo Guessing Game':
-                    #Logo Guessing Game
-                    lg_play_again = 0
-                    while lg_play_again == 0:
-                        twitter = mpimg.imread('twitter.jpg')
-                        plt.imshow(twitter)
-                        plt.show()
-                        plt.close()
-                        lg_again = input('Would you like to play again?: ')
-                        if lg_again == 'Yes':
-                            lg_play_again = 0
-                        elif lg_again == 'No':
-                            lg_play_again = 1
                         else:
                             print('Invalid input.')
                 elif game == 'Math Games':
@@ -1116,9 +1060,6 @@ while x == 0 and password_attempts != 3:
                         cc_currency2 = input('Enter the currency you want to convert to: ')
                         cc_amount = float(input('How much currency?: '))
                         cc_var.convert(cc_currency1, cc_currency2, cc_amount)
-            elif application == 'Settings':
-                #Settings
-                s = input()
             elif application == 'Graphing Tool':
                 #Graphing tool
                 #Works only with data science (matplotlib)
